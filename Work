@@ -1,0 +1,420 @@
+# FFaker reference
+
+ * [FFaker::AWS](#ffakeraws)
+ * [FFaker::Address](#ffakeraddress)
+ * [FFaker::AddressAU](#ffakeraddressau)
+ * [FFaker::AddressBE](#ffakeraddressbe)
+ * [FFaker::AddressBR](#ffakeraddressbr)
+ * [FFaker::AddressCA](#ffakeraddressca)
+ * [FFaker::AddressCH](#ffakeraddressch)
+ * [FFaker::AddressCHDE](#ffakeraddresschde)
+ * [FFaker::AddressCHFR](#ffakeraddresschfr)
+ * [FFaker::AddressCHIT](#ffakeraddresschit)
+ * [FFaker::AddressDA](#ffakeraddressda)
+ * [FFaker::AddressDE](#ffakeraddressde)
+ * [FFaker::AddressFI](#ffakeraddressfi)
+ * [FFaker::AddressFR](#ffakeraddressfr)
+ * [FFaker::AddressGR](#ffakeraddressgr)
+ * [FFaker::AddressID](#ffakeraddressid)
+ * [FFaker::AddressIN](#ffakeraddressin)
+ * [FFaker::AddressIT](#ffakeraddressit)
+ * [FFaker::AddressJA](#ffakeraddressja)
+ * [FFaker::AddressKR](#ffakeraddresskr)
+ * [FFaker::AddressMX](#ffakeraddressmx)
+ * [FFaker::AddressNL](#ffakeraddressnl)
+ * [FFaker::AddressPL](#ffakeraddresspl)
+ * [FFaker::AddressRU](#ffakeraddressru)
+ * [FFaker::AddressSE](#ffakeraddressse)
+ * [FFaker::AddressSN](#ffakeraddresssn)
+ * [FFaker::AddressUA](#ffakeraddressua)
+ * [FFaker::AddressUK](#ffakeraddressuk)
+ * [FFaker::AddressUS](#ffakeraddressus)
+ * [FFaker::Airline](#ffakerairline)
+ * [FFaker::Animal](#ffakeranimal)
+ * [FFaker::AnimalBR](#ffakeranimalbr)
+ * [FFaker::AnimalCN](#ffakeranimalcn)
+ * [FFaker::AnimalES](#ffakeranimales)
+ * [FFaker::AnimalPL](#ffakeranimalpl)
+ * [FFaker::AnimalUS](#ffakeranimalus)
+ * [FFaker::Avatar](#ffakeravatar)
+ * [FFaker::BaconIpsum](#ffakerbaconipsum)
+ * [FFaker::Bank](#ffakerbank)
+ * [FFaker::BankUS](#ffakerbankus)
+ * [FFaker::Book](#ffakerbook)
+ * [FFaker::Boolean](#ffakerboolean)
+ * [FFaker::CheesyLingo](#ffakercheesylingo)
+ * [FFaker::Code](#ffakercode)
+ * [FFaker::Color](#ffakercolor)
+ * [FFaker::ColorPL](#ffakercolorpl)
+ * [FFaker::ColorUA](#ffakercolorua)
+ * [FFaker::Company](#ffakercompany)
+ * [FFaker::CompanyCN](#ffakercompanycn)
+ * [FFaker::CompanyFR](#ffakercompanyfr)
+ * [FFaker::CompanyIT](#ffakercompanyit)
+ * [FFaker::CompanyJA](#ffakercompanyja)
+ * [FFaker::CompanySE](#ffakercompanyse)
+ * [FFaker::Conference](#ffakerconference)
+ * [FFaker::CoursesFR](#ffakercoursesfr)
+ * [FFaker::Crypto](#ffakercrypto)
+ * [FFaker::Currency](#ffakercurrency)
+ * [FFaker::Date](#ffakerdate)
+ * [FFaker::DizzleIpsum](#ffakerdizzleipsum)
+ * [FFaker::Education](#ffakereducation)
+ * [FFaker::EducationCN](#ffakereducationcn)
+ * [FFaker::Filesystem](#ffakerfilesystem)
+ * [FFaker::Food](#ffakerfood)
+ * [FFaker::FoodPL](#ffakerfoodpl)
+ * [FFaker::FreedomIpsum](#ffakerfreedomipsum)
+ * [FFaker::Game](#ffakergame)
+ * [FFaker::Gender](#ffakergender)
+ * [FFaker::GenderBR](#ffakergenderbr)
+ * [FFaker::GenderCN](#ffakergendercn)
+ * [FFaker::GenderID](#ffakergenderid)
+ * [FFaker::GenderIT](#ffakergenderit)
+ * [FFaker::GenderJA](#ffakergenderja)
+ * [FFaker::GenderJP](#ffakergenderjp)
+ * [FFaker::GenderKR](#ffakergenderkr)
+ * [FFaker::GenderPL](#ffakergenderpl)
+ * [FFaker::GenderRU](#ffakergenderru)
+ * [FFaker::Geolocation](#ffakergeolocation)
+ * [FFaker::Guid](#ffakerguid)
+ * [FFaker::HTMLIpsum](#ffakerhtmlipsum)
+ * [FFaker::HealthcareIpsum](#ffakerhealthcareipsum)
+ * [FFaker::HealthcareRU](#ffakerhealthcareru)
+ * [FFaker::HipsterIpsum](#ffakerhipsteripsum)
+ * [FFaker::Identification](#ffakeridentification)
+ * [FFaker::IdentificationBR](#ffakeridentificationbr)
+ * [FFaker::IdentificationEC](#ffakeridentificationec)
+ * [FFaker::IdentificationES](#ffakeridentificationes)
+ * [FFaker::IdentificationESCL](#ffakeridentificationescl)
+ * [FFaker::IdentificationESCO](#ffakeridentificationesco)
+ * [FFaker::IdentificationFI](#ffakeridentificationfi)
+ * [FFaker::IdentificationIN](#ffakeridentificationin)
+ * [FFaker::IdentificationIT](#ffakeridentificationit)
+ * [FFaker::IdentificationKR](#ffakeridentificationkr)
+ * [FFaker::IdentificationMX](#ffakeridentificationmx)
+ * [FFaker::IdentificationPL](#ffakeridentificationpl)
+ * [FFaker::IdentificationTW](#ffakeridentificationtw)
+ * [FFaker::Image](#ffakerimage)
+ * [FFaker::Internet](#ffakerinternet)
+ * [FFaker::InternetSE](#ffakerinternetse)
+ * [FFaker::JoJo](#ffakerjojo)
+ * [FFaker::Job](#ffakerjob)
+ * [FFaker::JobBR](#ffakerjobbr)
+ * [FFaker::JobCN](#ffakerjobcn)
+ * [FFaker::JobFR](#ffakerjobfr)
+ * [FFaker::JobIT](#ffakerjobit)
+ * [FFaker::JobJA](#ffakerjobja)
+ * [FFaker::JobKR](#ffakerjobkr)
+ * [FFaker::JobTW](#ffakerjobtw)
+ * [FFaker::JobVN](#ffakerjobvn)
+ * [FFaker::Locale](#ffakerlocale)
+ * [FFaker::Lorem](#ffakerlorem)
+ * [FFaker::LoremAR](#ffakerloremar)
+ * [FFaker::LoremBR](#ffakerlorembr)
+ * [FFaker::LoremCN](#ffakerloremcn)
+ * [FFaker::LoremFR](#ffakerloremfr)
+ * [FFaker::LoremIE](#ffakerloremie)
+ * [FFaker::LoremIT](#ffakerloremit)
+ * [FFaker::LoremJA](#ffakerloremja)
+ * [FFaker::LoremKR](#ffakerloremkr)
+ * [FFaker::LoremPL](#ffakerlorempl)
+ * [FFaker::LoremRU](#ffakerloremru)
+ * [FFaker::LoremTW](#ffakerloremtw)
+ * [FFaker::LoremUA](#ffakerloremua)
+ * [FFaker::Movie](#ffakermovie)
+ * [FFaker::Music](#ffakermusic)
+ * [FFaker::Name](#ffakername)
+ * [FFaker::NameAR](#ffakernamear)
+ * [FFaker::NameBR](#ffakernamebr)
+ * [FFaker::NameCN](#ffakernamecn)
+ * [FFaker::NameCS](#ffakernamecs)
+ * [FFaker::NameDA](#ffakernameda)
+ * [FFaker::NameDE](#ffakernamede)
+ * [FFaker::NameES](#ffakernamees)
+ * [FFaker::NameFR](#ffakernamefr)
+ * [FFaker::NameGA](#ffakernamega)
+ * [FFaker::NameGR](#ffakernamegr)
+ * [FFaker::NameID](#ffakernameid)
+ * [FFaker::NameIN](#ffakernamein)
+ * [FFaker::NameIT](#ffakernameit)
+ * [FFaker::NameJA](#ffakernameja)
+ * [FFaker::NameKH](#ffakernamekh)
+ * [FFaker::NameKR](#ffakernamekr)
+ * [FFaker::NameMX](#ffakernamemx)
+ * [FFaker::NameNB](#ffakernamenb)
+ * [FFaker::NameNL](#ffakernamenl)
+ * [FFaker::NamePH](#ffakernameph)
+ * [FFaker::NamePL](#ffakernamepl)
+ * [FFaker::NameRU](#ffakernameru)
+ * [FFaker::NameSE](#ffakernamese)
+ * [FFaker::NameSN](#ffakernamesn)
+ * [FFaker::NameTH](#ffakernameth)
+ * [FFaker::NameTHEN](#ffakernamethen)
+ * [FFaker::NameTW](#ffakernametw)
+ * [FFaker::NameUA](#ffakernameua)
+ * [FFaker::NameVN](#ffakernamevn)
+ * [FFaker::NatoAlphabet](#ffakernatoalphabet)
+ * [FFaker::Number](#ffakernumber)
+ * [FFaker::PhoneNumber](#ffakerphonenumber)
+ * [FFaker::PhoneNumberAU](#ffakerphonenumberau)
+ * [FFaker::PhoneNumberBR](#ffakerphonenumberbr)
+ * [FFaker::PhoneNumberCH](#ffakerphonenumberch)
+ * [FFaker::PhoneNumberCU](#ffakerphonenumbercu)
+ * [FFaker::PhoneNumberDA](#ffakerphonenumberda)
+ * [FFaker::PhoneNumberDE](#ffakerphonenumberde)
+ * [FFaker::PhoneNumberFR](#ffakerphonenumberfr)
+ * [FFaker::PhoneNumberID](#ffakerphonenumberid)
+ * [FFaker::PhoneNumberIT](#ffakerphonenumberit)
+ * [FFaker::PhoneNumberJA](#ffakerphonenumberja)
+ * [FFaker::PhoneNumberKR](#ffakerphonenumberkr)
+ * [FFaker::PhoneNumberMX](#ffakerphonenumbermx)
+ * [FFaker::PhoneNumberNL](#ffakerphonenumbernl)
+ * [FFaker::PhoneNumberPL](#ffakerphonenumberpl)
+ * [FFaker::PhoneNumberRU](#ffakerphonenumberru)
+ * [FFaker::PhoneNumberSE](#ffakerphonenumberse)
+ * [FFaker::PhoneNumberSG](#ffakerphonenumbersg)
+ * [FFaker::PhoneNumberSN](#ffakerphonenumbersn)
+ * [FFaker::PhoneNumberTW](#ffakerphonenumbertw)
+ * [FFaker::PhoneNumberUA](#ffakerphonenumberua)
+ * [FFaker::Product](#ffakerproduct)
+ * [FFaker::SSN](#ffakerssn)
+ * [FFaker::SSNMX](#ffakerssnmx)
+ * [FFaker::SSNSE](#ffakerssnse)
+ * [FFaker::SemVer](#ffakersemver)
+ * [FFaker::Skill](#ffakerskill)
+ * [FFaker::Sport](#ffakersport)
+ * [FFaker::SportPL](#ffakersportpl)
+ * [FFaker::SportRU](#ffakersportru)
+ * [FFaker::SportUS](#ffakersportus)
+ * [FFaker::String](#ffakerstring)
+ * [FFaker::Time](#ffakertime)
+ * [FFaker::Tweet](#ffakertweet)
+ * [FFaker::UUID](#ffakeruuid)
+ * [FFaker::Unit](#ffakerunit)
+ * [FFaker::UnitEnglish](#ffakerunitenglish)
+ * [FFaker::UnitMetric](#ffakerunitmetric)
+ * [FFaker::Vehicle](#ffakervehicle)
+ * [FFaker::Venue](#ffakervenue)
+ * [FFaker::Youtube](#ffakeryoutube)
+
+## FFaker::AWS
+
+| Method | Example |
+| ------ | ------- |
+| `instance_tenancy` | dedicated, default, host |
+| `instance_type` | cc1.4xlarge, m4.10xlarge, m2.2xlarge |
+| `offering_type` | Heavy Utilization, Medium Utilization, Light Utilization |
+| `product_description` | Windows (Amazon VPC), Windows with SQL Server Standard, Linux/UNIX (Amazon VPC) |
+
+## FFaker::Address
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 6622, 8173, 13934 |
+| `city` | North Tarshaport, East Shaunnaborough, New Imogenemouth |
+| `city_prefix` | New, West, South |
+| `city_suffix` | port, land, mouth |
+| `country` | Serbia, Antarctica, French Southern Territories |
+| `country_code` | TV, MK, GP |
+| `neighborhood` | Renton West, Allegheny West, Rockville East of Hungerford Dr |
+| `secondary_address` | Suite 432, Suite 912, Apt. 038 |
+| `street_address` | 10194 Lorilee Union, 746 Jerold Motorway, 042 Merlin Union |
+| `street_name` | Donnelly Oval, Beaulah Prairie, Kutch Rapid |
+| `street_suffix` | Path, Valleys, Mount |
+| `time_zone` | Pacific/Noumea, Asia/Novosibirsk, America/Juneau |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+## FFaker::AddressAU
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 22618, 0808, 3621 |
+| `city` | South Delicia, East Elsy, Kovacekfurt |
+| `city_prefix` | Port, Lake, East |
+| `city_suffix` | mouth, borough, ton |
+| `country` | Bonaire, Sint Eustatius and Saba, Turks and Caicos Islands, Japan |
+| `country_code` | RE, MF, AF |
+| `full_address` | 2049 Louise Station, Wangaratta VIC 6330, 476 Hermina Motorway, Launceston TAS 4551, 21850 Runolfsdottir Ranch, Blacktown NSW 5253 |
+| `neighborhood` | Seven Hills Area, Bridesburg, Far Rockaway/Bayswater |
+| `postcode` | 7010, 6053, 2200 |
+| `secondary_address` | Apt. 978, Suite 827, Apt. 768 |
+| `state` | Queensland, Tasmania, Australian Capital Territory |
+| `state_abbr` | QLD, NT, ACT |
+| `street_address` | 936 Emelda Glen, 3477 Onie Brooks, 393 Quitzon Lock |
+| `street_name` | Tatyana Parkway, Tabitha Crossing, Chun Park |
+| `street_suffix` | Stream, Greens, Extension |
+| `suburb` | Newcastle, O'Connor, Canberra |
+| `time_zone` | Australia/Brisbane, Australia/Canberra, Australia/Melbourne |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+## FFaker::AddressBE
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 4, 4b, 7a |
+| `city` | Mont-de-l'Enclus, Malle, Bütgenbach |
+| `city_prefix` | East, West, North |
+| `city_suffix` | port, haven, mouth |
+| `country` | Switzerland, Iraq, Italy |
+| `country_code` | BL, MG, BO |
+| `neighborhood` | Sunshine-Gardens, Candlewood Country Club, Jupiter South/Abacoa |
+| `postal_code` | 5227, 8664, 1471 |
+| `province` | Liège, Vlaams-Brabant, Luxembourg |
+| `secondary_address` | Suite 655, Suite 428, Apt. 496 |
+| `street_address` | Schillerbaan 6b, Leonorastraat 8b, Rolfstraat 583 |
+| `street_name` | Gutmannstraat, Justinestraat, Denesikstraat |
+| `street_suffix` | straat, baan, steenweg |
+| `time_zone` | Europe/Lisbon, Europe/Stockholm, Europe/Athens |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | 2947, 6880, 1481 |
+
+## FFaker::AddressBR
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 36276, 673, 992 |
+| `city` | Igarassu, Iguatu, Taboão da Serra |
+| `city_prefix` | Port, Lake, West |
+| `city_suffix` | mouth, shire, fort |
+| `complement` | Fundos, Apartamento 187, Casa Térrea |
+| `country` | Austria, Guatemala, Switzerland |
+| `country_code` | SS, TF, KM |
+| `full_address` | Travessa Adeilton Cavalcante, 71804, Jardim Alírio, Serra, Acre, Brazil, Rua Abrahão Silva Cavalcante, 23342, Jardim Narcisa, Pindamonhangaba, Espírito Santo, Brazil, Travessa Bina Souza, 56115, Parque Candelária, Parnaíba, Paraná, Brazil |
+| `neighborhood` | Parque Neli, Parque Bitenha, Parque Danis |
+| `secondary_address` | Apt. 370, Suite 051, Suite 503 |
+| `state` | Mato Grosso do Sul, Santa Catarina, Amazonas |
+| `state_abbr` | DF, PE, MS |
+| `street` | Rua Abinaldo Reis Batista, Rua Jaime Melo, Avenida Amadeu Moreira da Cunha |
+| `street_address` | 40910 Joeann Light, 34157 Runolfsson Port, 23811 Lucrecia Rue |
+| `street_name` | Demetrice Plaza, Lavinia Junctions, Pasty Mall |
+| `street_prefix` | Alameda, Travessa, Avenida |
+| `street_suffix` | Shoal, Brooks, Islands |
+| `time_zone` | Pacific/Noumea, Asia/Dhaka, Pacific/Fiji |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | 83207-652, 31560-160, 71920-582 |
+
+## FFaker::AddressCA
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 8323, 110, 3658 |
+| `city` | Nanaimo, Rouyn-Noranda, Maple Ridge |
+| `city_prefix` | North, South, West |
+| `city_suffix` | fort, berg, side |
+| `country` | Saint Barthélemy, Mayotte, Uzbekistan |
+| `country_code` | GB, DJ, CA |
+| `neighborhood` | South of Bell Road, Candlewood Country Club, South of Lake Shore Blvd |
+| `postal_code` | G9C 5T4, B5S 1E1, L0X 1E7 |
+| `province` | Nunavut, Newfoundland and Labrador, British Columbia |
+| `province_abbr` | NT, SK, BC |
+| `secondary_address` | Suite 323, Suite 032, Suite 943 |
+| `street_address` | 48701 Lebsack Branch, 207 Swaniawski Hollow, 06059 Leoma Mount |
+| `street_name` | Myrtis Unions, Tracie Extensions, Cartwright Mill |
+| `street_suffix` | Port, Rest, Shoal |
+| `time_zone` | Asia/Kabul, Pacific/Fiji, America/Chicago |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+## FFaker::AddressCH
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 1082, 6501, 90730 |
+| `canton_abbr` | BS, AR, SZ |
+| `city` | New Abigailtown, East Aleshia, Devonaborough |
+| `city_prefix` | West, New, East |
+| `city_suffix` | mouth, burgh, port |
+| `country` | Lao People's Democratic Republic, Faroe Islands, Tunisia |
+| `country_code` | RE, CK, AO |
+| `neighborhood` | Sagaponack Seaside, North Norridge, South of Lake Ave |
+| `postal_code` | 4020, 6017, 6938 |
+| `secondary_address` | Apt. 781, Suite 237, Apt. 747 |
+| `street_address` | 991 Britney Corner, 64051 Mabel Shores, 897 Lanell Manors |
+| `street_name` | Vince Path, Cletus Heights, Gutkowski Island |
+| `street_suffix` | Pines, Ways, Forges |
+| `time_zone` | America/Regina, Pacific/Tongatapu, Asia/Jerusalem |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+## FFaker::AddressCHDE
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 7371, 8546, 196 |
+| `canton` | Freiburg, Solothurn, Appenzell Ausserrhoden |
+| `canton_abbr` | SZ, VD, AR |
+| `city` | Chasburgh, New Amina, Murphyview |
+| `city_prefix` | New, Lake, West |
+| `city_suffix` | fort, furt, mouth |
+| `country` | Aruba, Puerto Rico, Jamaica |
+| `country_code` | CF, AM, UZ |
+| `neighborhood` | Pennypack, North East Irwindale, Seven Hills Area |
+| `postal_code` | 6158, 2086, 7852 |
+| `secondary_address` | Apt. 475, Apt. 735, Suite 202 |
+| `street_address` | 7880 Ned Lodge, 597 Grant Shoals, 037 Rima Crest |
+| `street_name` | Ramiro Ports, Maria Cape, Zieme Fork |
+| `street_suffix` | Lights, Squares, Plain |
+| `time_zone` | Europe/Paris, Etc/UTC, America/Regina |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+## FFaker::AddressCHFR
+
+| Method | Example |
+| ------ | ------- |
+| `building_number` | 5198, 1502, 4327 |
+| `canton` | Jura, Argovie, Berne |
+| `canton_abbr` | AR, FR, SH |
+| `city` | Kunzefurt, South Dannielle, East Silvaland |
+| `city_prefix` | West, Port, New |
+| `city_suffix` | side, berg, town |
+| `country` | Bahamas, Greenland, United Arab Emirates |
+| `country_code` | ZW, IE, MY |
+| `neighborhood` | Pound Ridge East, Olmsted Falls Central, Ocean Parkway South |
+| `postal_code` | 2241, 7978, 2780 |
+| `secondary_address` | Suite 117, Suite 266, Apt. 616 |
+| `street_address` | 747 Beier Station, 4548 Carroll Radial, 2671 Ruthe Walk |
+| `street_name` | Nicol Grove, Berta Gateway, Ortiz Lights |
+| `street_suffix` | Land, Underpass, Alley |
+| `time_zone` | Europe/Amsterdam, Australia/Brisbane, America/Juneau |
+| `uk_country` | ❗ *[uk_country] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_county` | ❗ *[uk_county] is deprecated. For UK addresses please use the AddressUK module* |
+| `uk_postcode` | ❗ *[uk_postcode] is deprecated. For UK addresses please use the AddressUK module* |
+| `us_state` | ❗ *[us_state] is deprecated. For US addresses please use the AddressUS module* |
+| `us_state_abbr` | ❗ *[state_abbr] is deprecated. For US addresses please use the AddressUS module* |
+| `zip_code` | ❗ *[zip_code] is deprecated. For US addresses please use the AddressUS module* |
+
+## FFaker::AddressCHIT
+
+| Method | E
